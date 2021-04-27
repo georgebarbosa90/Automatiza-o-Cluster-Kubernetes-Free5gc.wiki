@@ -47,9 +47,9 @@ DOC ANSIBLE
 > -  Python 2 (versão 2.7) ou superior
 > -  SSH
 
->Instalação Ansible no Debian
->
->Adicione a seguinte linha a /etc/apt/sources.list:
+Instalação Ansible no Debian
+
+Adicione a seguinte linha a /etc/apt/sources.list:
 ```bash
 deb http://ppa.launchpad.net/ansible/ansible/ubuntu trusty main
 ```
