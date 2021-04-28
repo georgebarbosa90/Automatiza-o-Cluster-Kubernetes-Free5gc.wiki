@@ -47,14 +47,14 @@ Os playbook são altamente adaptáveis as demandas especificas, podemos criar v�
 sudo ssh-keygen
 ``` 
 
-DOC ANSIBLE
+## 5 INSTALAÇÃO ANSIBLE
 
 > - Requisitos mínimos:
 >
-> -  Python 2 (versão 2.7) ou superior
-> -  SSH
+>   - Python 2 (versão 2.7) ou superior
+>   - SSH
 
-Instalação Ansible no Debian
+Instalação Ansible no Ubuntu
 
 Adicione a seguinte linha a /etc/apt/sources.list:
 ```bash
