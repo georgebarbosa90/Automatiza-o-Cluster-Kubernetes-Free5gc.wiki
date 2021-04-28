@@ -41,9 +41,12 @@ sudo ansible web_servers -m apt -a “name=apache state=installed”
 
 ### 4.2 Playbook
 Em contraponto aos comandos executados em ad hoc, o playbook é um arquivo organizado em tarefas sequenciais para serem executadas nos hosts destinos. Escrito em YAML, sintaxe realmente simplificada, fácil de entender e sua leitura.
-Os playbook são altamente adaptáveis as demandas especificas, podemos criar vários playbooks com inúmeras tarefas e alcançável a diferentes grupos de hosts.
-<p align="center">[[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/03.png|alt=Playbook]]</p>
-<p align="center">Playbook</p>
+Os playbooks são altamente adaptáveis as demandas especificas, podemos criar vários playbooks com inúmeras tarefas e alcançável a diferentes grupos de hosts.
+<p align="center">[[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/05.png|alt=Playbook]]</p>
+<p align="center">Aplicação de tarefas baseadas em estado</p>
+
+<p align="center">[[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/04.png|alt=Playbook]]</p>
+<p align="center">Playbook executando tarefas localhost</p>
 
 ## 5 INSTALAÇÃO ANSIBLE
 
