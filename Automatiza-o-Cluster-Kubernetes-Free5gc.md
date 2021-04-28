@@ -42,15 +42,12 @@ sudo ansible web_servers -m apt -a “name=apache state=installed”
 ### 4.2 Playbook
 Em contraponto aos comandos executados em ad hoc, o playbook é um arquivo organizado em tarefas sequenciais para serem executadas nos hosts destinos. Escrito em YAML, sintaxe realmente simplificada, fácil de entender e sua leitura.
 Os playbook são altamente adaptáveis as demandas especificas, podemos criar vários playbooks com inúmeras tarefas e alcançável a diferentes grupos de hosts.
-
-```bash
-sudo ssh-keygen
-``` 
+<p align="center">[[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/03.png|alt=Playbook]]</p>
+<p align="center">Playbook</p>
 
 ## 5 INSTALAÇÃO ANSIBLE
 
 > - Requisitos mínimos:
->
 >   - Python 2 (versão 2.7) ou superior
 >   - SSH
 
@@ -74,3 +71,10 @@ Qualquer que seja o método de instalação do Ansible escolhido, você pode tes
 sudo ansible all -m ping --ask-pass
 ```
 Você também pode usar "sudo make install"
+
+
+## 6 CONFIGURAÇÃO CHAVES SSH
+
+```bash
+sudo ssh-keygen
+``` 
