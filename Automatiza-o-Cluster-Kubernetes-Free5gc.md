@@ -9,7 +9,7 @@ Você pode utilizar comandos ad hoc ou usar Playbooks.</p>
 
 ## 2 COMUNICAÇÃO
 <p align="justify">A comunicação acontece através do protocolo SSH (default), onde será necessário fazer autenticação por chave ou senha. Porém, podemos admitir outras maneiras outros métodos de autenticação como Kerberos.</p>
-![Comunicação Chaves SSH](https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/Comunica%C3%A7%C3%A3o%20SSH%20ansible.png)
+![Comunicação Chaves SSH](/img/01.png)
 
 ## 3 INVENTÁRIO 
 <p align="justify">Arquivo de texto simples, onde você pode lista sua maquinas a serem gerenciadas. Podendo ser classificadas em grupos para melhor aplicação dos playbooks, isto não impede de você ter mais de um inventário para usabilidade especifica.
