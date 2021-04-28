@@ -2,6 +2,7 @@
 
 
 <div></div>
+
 ## 1 INTRODUÇÃO
 <p align="justify">Ferramenta opensource de automação de Tecnologia da Informação de simples implementação. Possui a capacidade e bastante utilizada para gerenciamento de configuração em ambiente on-premises (local), provisionamento em infraestrutura em nuvem, gerenciamento de serviço de redes e entre outras possibilidades.
 Projetado para viabilizar a modelagem e gerenciamento de infraestrutura de TI, através de esquemas de relacionamento com alcance de vários hosts simultaneamente.
