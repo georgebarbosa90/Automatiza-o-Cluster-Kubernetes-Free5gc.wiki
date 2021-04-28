@@ -2,6 +2,7 @@
 helm repo add stable https://charts.helm.sh/stable
 ``` 
 
+
 ```bash
 helm search repo stable
 NAME                                    CHART VERSION   APP VERSION                     DESCRIPTION
@@ -11,11 +12,13 @@ stable/airflow                          4.1.0           1.10.4                  
 stable/ambassador                       4.1.0           0.81.0                          A Helm chart for Datawire Ambassador
 ``` 
 
+
 ```bash
 $ helm repo update              # Make sure we get the latest list of charts
 $ helm install stable/mysql --generate-name
 Released smiling-penguin
-```bash
+```
+
 
 <p align="justify">No exemplo acima, o gráfico foi lançado, e o nome do nosso novo lançamento é .stable/mysqlsmiling-penguin</p>
 
