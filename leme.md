@@ -1,4 +1,4 @@
-<p align="center">[[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/helm01.jpg|alt=Ansible]]</p>
+<p align="center">[[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/helm00.jpg|alt=Ansible]]</p>
 
 # HELM
 
