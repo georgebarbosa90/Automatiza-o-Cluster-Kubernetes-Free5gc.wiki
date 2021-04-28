@@ -1,5 +1,7 @@
 # ANSIBLE
 
+
+<div></div>
 ## 1 INTRODUÇÃO
 <p align="justify">Ferramenta opensource de automação de Tecnologia da Informação de simples implementação. Possui a capacidade e bastante utilizada para gerenciamento de configuração em ambiente on-premises (local), provisionamento em infraestrutura em nuvem, gerenciamento de serviço de redes e entre outras possibilidades.
 Projetado para viabilizar a modelagem e gerenciamento de infraestrutura de TI, através de esquemas de relacionamento com alcance de vários hosts simultaneamente.
@@ -23,7 +25,7 @@ Imprescindível salientar que poderá alterar a qualquer momento a lista de host
 ## 4 COMANDOS
 ### 4.1 Ad Hoc
 <p align="justify">Para que os comandos sejam acionados remotamente aos hosts gerenciados, basta que tenha comunicação entre Ansible server e demais hosts.
-Exemplo abaixo descreve a simplicidade de implementação, usando os módulos Ansible para tratar os comandos disparados até os hosts destinatários. ```bash $ ansible-doc -l.</p> ```
+Exemplo abaixo descreve a simplicidade de implementação, usando os módulos Ansible para tratar os comandos disparados até os hosts destinatários. $ ansible-doc -l.</p>
 
 ```bash
 sudo ansible all -m ping 
