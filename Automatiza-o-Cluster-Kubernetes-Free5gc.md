@@ -8,8 +8,11 @@ Você pode utilizar comandos ad hoc ou usar Playbooks.</p>
 
 ## 2 COMUNICAÇÃO
 <p align="justify">A comunicação acontece através do protocolo SSH (default), onde será necessário fazer autenticação por chave ou senha. Porém, podemos admitir outras maneiras outros métodos de autenticação como Kerberos.</p>
-[[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/01.png|alt=Cominicação chaves SSH]]
+[[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/01.png|alt=Comunicação chaves SSH]]
+<p align="center">Comunicação chaves SSH</p>
+
 [[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/02.png|alt=Chaves públicas autorizadas SSH]]
+<p align="center">Chaves públicas autorizadas SSH</p>
 
 ## 3 INVENTÁRIO 
 <p align="justify">Arquivo de texto simples, onde você pode lista sua maquinas a serem gerenciadas. Podendo ser classificadas em grupos para melhor aplicação dos playbooks, isto não impede de você ter mais de um inventário para usabilidade especifica.
