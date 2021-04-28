@@ -1,3 +1,4 @@
+<p align="center">[[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/Ansible.png|alt=Ansible]]</p>
 # ANSIBLE
 
 
