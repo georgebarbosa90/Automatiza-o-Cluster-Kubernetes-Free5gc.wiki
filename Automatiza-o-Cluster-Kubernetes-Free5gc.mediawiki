@@ -1,14 +1,14 @@
 # ANSIBLE
 
 ## 1 INTRODUÇÃO
-<p align="justify">Ferramenta opensource de automação de Tecnologia da Informação de simples implementação. Possui a capacidade e bastante utilizada para gerenciamento de configuração em ambiente on-premises (local), provisionamento em infraestrutura em nuvem, gerenciamento de serviço de redes e entre outras possibilidades.</p>
+<p align="justify">Ferramenta opensource de automação de Tecnologia da Informação de simples implementação. Possui a capacidade e bastante utilizada para gerenciamento de configuração em ambiente on-premises (local), provisionamento em infraestrutura em nuvem, gerenciamento de serviço de redes e entre outras possibilidades.
 Projetado para viabilizar a modelagem e gerenciamento de infraestrutura de TI, através de esquemas de relacionamento com alcance de vários hosts simultaneamente.
 Diferente de outra ferramenta deste tipo ele não necessita de agentes instalados em seus clientes ou de qualquer camada de segurança de adicional de terceiros.
 Você pode utilizar comandos ad hoc ou usar Playbooks.</p>
 
 ## 2 COMUNICAÇÃO
 <p align="justify">A comunicação acontece através do protocolo SSH (default), onde será necessário fazer autenticação por chave ou senha. Porém, podemos admitir outras maneiras outros métodos de autenticação como Kerberos.</p>
-![Comunicação Chaves SSH](Automatiza-o-Cluster-Kubernetes-Free5gc/img/01.png)
+
 
 ## 3 INVENTÁRIO 
 <p align="justify">Arquivo de texto simples, onde você pode lista sua maquinas a serem gerenciadas. Podendo ser classificadas em grupos para melhor aplicação dos playbooks, isto não impede de você ter mais de um inventário para usabilidade especifica.
