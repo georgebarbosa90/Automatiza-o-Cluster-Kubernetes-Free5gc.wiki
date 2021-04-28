@@ -23,7 +23,7 @@ Imprescindível salientar que poderá alterar a qualquer momento a lista de host
 ## 4 COMANDOS
 ### 4.1 Ad Hoc
 <p align="justify">Para que os comandos sejam acionados remotamente aos hosts gerenciados, basta que tenha comunicação entre Ansible server e demais hosts.
-Exemplo abaixo descreve a simplicidade de implementação, usando os módulos Ansible para tratar os comandos disparados até os hosts destinatários. $ ansible-doc -l.</p>
+Exemplo abaixo descreve a simplicidade de implementação, usando os módulos Ansible para tratar os comandos disparados até os hosts destinatários. ```bash $ ansible-doc -l.</p>```
 
 ```bash
 sudo ansible all -m ping 
