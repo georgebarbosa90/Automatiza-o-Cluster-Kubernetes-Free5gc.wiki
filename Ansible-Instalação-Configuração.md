@@ -7,7 +7,7 @@
 
 ## 5 INSTALAÇÃO ANSIBLE
 
-> - Requisitos mínimos:
+Requisitos mínimos:
 >   - Python 2 (versão 2.7) ou superior
 >   - SSH
 
