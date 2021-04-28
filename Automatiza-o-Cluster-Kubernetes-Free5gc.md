@@ -17,7 +17,8 @@ Você pode utilizar comandos ad hoc ou usar Playbooks.</p>
 ## 3 INVENTÁRIO 
 <p align="justify">Arquivo de texto simples, onde você pode lista sua maquinas a serem gerenciadas. Podendo ser classificadas em grupos para melhor aplicação dos playbooks, isto não impede de você ter mais de um inventário para usabilidade especifica.
 Imprescindível salientar que poderá alterar a qualquer momento a lista de hosts gerenciados no inventário, sem a necessidade de atribuir configuração adicional.</p> 
-![](https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/Comunica%C3%A7%C3%A3o%20Chaves%20SSH%20ansible.png)
+<p align="center">[[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/03.png|alt=Hosts atingíveis com Inventory]]</p>
+<p align="center">Hosts atingíveis com Inventory</p>
 
 ## 4 COMANDOS
 ### 4.1 Ad Hoc
