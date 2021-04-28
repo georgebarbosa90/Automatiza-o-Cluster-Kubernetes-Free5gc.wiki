@@ -47,24 +47,25 @@ Projeto criado na CNCF e é mantido pela comunidade Helm (Google, Microsoft, Bit
 <p align="center">[[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/estrutura_diretorio.png|alt=diretory_helm]]</p>
 <p align="center">Estrutura de Diretório Helm</p>
 
-> - chart/:
+#### chart/:
 >  - As dependências de gráficos gerenciadas manualmente podem ser colocadas neste diretório, embora seja tipicamente melhor usar para vincular dinamicamente dependências.requirements.yaml
 
-> - templates/:
+#### templates/:
 >  - Este diretório contém arquivos de modelo que são combinados com valores de configuração (da linha de comando) e renderizados em manifestos kubernetes. Os modelos usam o formato de modelo da linguagem de programação Go.values.yaml
 
-> - chart.yaml:
+#### chart.yaml:
 >  - Um arquivo YAML com metadados sobre o gráfico, como nome e versão do gráfico, informações de manutenção, um site relevante e palavras-chave de pesquisa.
 
-> - LICENÇA:
+#### LICENÇA:
 >  - Uma licença de texto simples para o gráfico.
 
-> - README.md:
+#### README.md:
 >  - Um arquivo readme com informações para usuários do gráfico.
 
-> - requirements.yaml:
+#### requirements.yaml:
 >  - Um arquivo YAML que lista as dependências do gráfico.
 
-> - values.yaml:
+#### values.yaml:
+
 >  - Um arquivo YAML de valores de configuração padrão para o gráfico.
 
