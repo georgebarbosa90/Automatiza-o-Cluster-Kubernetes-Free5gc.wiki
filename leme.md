@@ -44,24 +44,27 @@ Projeto criado na CNCF e é mantido pela comunidade Helm (Google, Microsoft, Bit
 > - Controla versionamento.
 
 ## 4 ARQUITETURA
-chart/:
-As dependências de gráficos gerenciadas manualmente podem ser colocadas neste diretório, embora seja tipicamente melhor usar para vincular dinamicamente dependências.requirements.yaml
+<p align="center">[[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/estrutura_diretorio.png|alt=diretory_helm]]</p>
+<p align="center">Estrutura de Diretório Helm</p>
 
-templates/:
-Este diretório contém arquivos de modelo que são combinados com valores de configuração (da linha de comando) e renderizados em manifestos kubernetes. Os modelos usam o formato de modelo da linguagem de programação Go.values.yaml
+> - chart/:
+>  - As dependências de gráficos gerenciadas manualmente podem ser colocadas neste diretório, embora seja tipicamente melhor usar para vincular dinamicamente dependências.requirements.yaml
 
-chart.yaml:
-Um arquivo YAML com metadados sobre o gráfico, como nome e versão do gráfico, informações de manutenção, um site relevante e palavras-chave de pesquisa.
+> - templates/:
+>  - Este diretório contém arquivos de modelo que são combinados com valores de configuração (da linha de comando) e renderizados em manifestos kubernetes. Os modelos usam o formato de modelo da linguagem de programação Go.values.yaml
 
-LICENÇA:
-Uma licença de texto simples para o gráfico.
+> - chart.yaml:
+>  - Um arquivo YAML com metadados sobre o gráfico, como nome e versão do gráfico, informações de manutenção, um site relevante e palavras-chave de pesquisa.
 
-README.md:
-Um arquivo readme com informações para usuários do gráfico.
+> - LICENÇA:
+>  - Uma licença de texto simples para o gráfico.
 
-requirements.yaml:
-Um arquivo YAML que lista as dependências do gráfico.
+> - README.md:
+>  - Um arquivo readme com informações para usuários do gráfico.
 
-values.yaml:
-Um arquivo YAML de valores de configuração padrão para o gráfico.
+> - requirements.yaml:
+>  - Um arquivo YAML que lista as dependências do gráfico.
+
+> - values.yaml:
+>  - Um arquivo YAML de valores de configuração padrão para o gráfico.
 
