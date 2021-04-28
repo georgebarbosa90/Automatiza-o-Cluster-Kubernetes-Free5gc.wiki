@@ -7,7 +7,7 @@
 ## 1 INTRODUÇÃO
 <p align="justify">Helm é uma ferramenta para gerenciar pacotes Kubernetes chamados gráficos (Chart). Gerencia os Deployments para Kubernetes.
 
-Projeto criado na CNCF e é mantido pela comunidade Helm (Google, Microsoft, Bitmani,...)</p>
+Projeto criado na CNCF e é mantido pela comunidade Helm (Google, Microsoft, Bitmani,...)<img>[[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/cloud_native.png|alt=cloud native computing foundation]]</p>
 
 ## 2 OBJETIVOS
 
