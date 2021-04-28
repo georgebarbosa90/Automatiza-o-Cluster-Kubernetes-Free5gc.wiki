@@ -1,4 +1,4 @@
-# REFERÊCNIAS
+# REFERÊNCIAS
 
 ## Core 5G
 >
