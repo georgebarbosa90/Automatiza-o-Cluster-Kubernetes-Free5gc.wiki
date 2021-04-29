@@ -28,25 +28,28 @@ sudo apt-get install helm
 
 ## Utilizando Helm v3
 
-Já com o gerenciador de pacotes para kubernetes instalado, podemos verifica alguns charts prontos disponíveis e seus status.
+Já com o gerenciador de pacotes para kubernetes instalado, podemos verifica alguns charts prontos disponíveis com status estavel. Logo abaixo, adicionamos o repositório de charts.
 
 ```bash
 helm repo add stable https://charts.helm.sh/stable
 ``` 
 
+<p align="center">[[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/verificando_charts_stable.png|alt=search repo charts stable]]</p>
+<p align="center">Busca por charts estáveis em repositório</p>
 
+## Instalando charts
+
+A nível de exemplo você pode instalar um gráfico (chart), seguindo as instruções abaixo:
+>
+> Avalie se você esta baixando de uma lista atualizada!
+>
+
+Exemplo
+>
+>http://helm.sh
+>
 ```bash
-helm search repo stable
-NAME                                    CHART VERSION   APP VERSION                     DESCRIPTION
-stable/acs-engine-autoscaler            2.2.2           2.1.1                           DEPRECATED Scales worker nodes within agent pools
-stable/aerospike                        0.2.8           v4.5.0.5                        A Helm chart for Aerospike in Kubernetes
-stable/airflow                          4.1.0           1.10.4                          Airflow is a platform to programmatically autho...
-stable/ambassador                       4.1.0           0.81.0                          A Helm chart for Datawire Ambassador
-``` 
-
-
-```bash
-$ helm repo update              # Make sure we get the latest list of charts
+$ helm repo update              
 $ helm install stable/mysql --generate-name
 Released smiling-penguin
 ```
