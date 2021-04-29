@@ -51,4 +51,9 @@ Os playbooks são altamente adaptáveis as demandas especificas, podemos criar v
 <p align="center">[[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/04.png|alt=Playbook]]</p>
 <p align="center">Playbook executando tarefas localhost</p>
 
+Para uma demonstração executei em host virtualizado VMworkstation, node ansible para host client:
+  
+<p align="center">[[https://github.com/georgebarbosa90/Automatiza-o-Cluster-Kubernetes-Free5gc/blob/main/img/executando_playbook.png|alt=Playbook em execução]]</p>
+<p align="center">Demo</p>
+
 ... em Construção
