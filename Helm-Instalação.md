@@ -57,9 +57,9 @@ Released smiling-penguin
 
 <p align="justify">No exemplo acima, o gráfico foi lançado, e o nome do nosso novo lançamento é .stable/mysqlsmiling-penguin</p>
 
-<p align="justify"></p>Você tem uma ideia simples das características deste gráfico MySQL executando . Ou você pode correr para obter todas as informações sobre o gráfico.helm show chart stable/mysqlhelm show all stable/mysql
+<p align="justify">Você tem uma ideia simples das características deste gráfico MySQL executando . Ou você pode correr para obter todas as informações sobre o gráfico.helm show chart stable/mysqlhelm show all stable/mysql</p>
 
-<p align="justify"></p>Sempre que você instala um gráfico, uma nova versão é criada. Assim, um gráfico pode ser instalado várias vezes no mesmo cluster. E cada um pode ser gerenciado e atualizado de forma independente.
+<p align="justify">Sempre que você instala um gráfico, uma nova versão é criada. Assim, um gráfico pode ser instalado várias vezes no mesmo cluster. E cada um pode ser gerenciado e atualizado de forma independente.</p>
 
 ## Principais Comandos
 
